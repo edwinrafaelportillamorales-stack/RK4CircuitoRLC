@@ -17,8 +17,8 @@ Sustituye USUARIO por tu nombre de usuario de GitHub y REPOSITORIO por el nombre
 git clone https://github.com/USUARIO/REPOSITORIO.git
 cd REPOSITORIO
 
-Compilar: javac ClaseRK4CircuitoRLC.java
-Ejecutar: java ClaseRK4CircuitoRLC
+Compilar: javac RK4CircuitoRLC.java
+Ejecutar: java RK4CircuitoRLC
 
 ## Ejemplo de resultado en consola
 
